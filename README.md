@@ -16,13 +16,13 @@ Meu objetivo é conquistar minha primeira oportunidade de estágio, crescer prof
     <img src="https://img.shields.io/badge/GitHub-CAUEJG-181717?style=for-the-badge&logo=github" />
   </a>
 
-  <a href="www.linkedin.com/in/caue-de-jesus-b43422325">
-    <img src="https://img.shields.io/badge/LinkedIn-Cauê%20de%20Jesus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+ <a href="https://www.linkedin.com/in/caue-de-jesus-b43422325" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Cauê%20de%20Jesus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-  <a href="caue01jesus@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="mailto:caue01jesus@gmail.com">
+  <img src="https://img.shields.io/badge/E--mail-caue01jesus@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+</a>
 </p>
 
 ---
@@ -43,8 +43,9 @@ Meu objetivo é conquistar minha primeira oportunidade de estágio, crescer prof
 
 # 🛠️ Tecnologias
 
-### Linguagens
+### Linguagens 
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
