@@ -80,13 +80,6 @@ Meu objetivo é conquistar minha primeira oportunidade de estágio, crescer prof
 
 ---
 
-# 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=tokyonight" />
-</p>
-
 ---
 
 # 🎯 Objetivos
